@@ -14,3 +14,21 @@ Maintainer: LXMASTER <maintainer@lynxtechs.com>
 Version: 1.2.6+jammy
 Installed-Size: 6166
 
+Package: simportal
+Architecture: amd64
+Depends: libc6 (>= 2.35), libcurl4 (>= 7.16.2), libgcc-s1 (>= 3.4), libgl1, libglfw3 (>= 3.3), libsodium23 (>= 0.6.1), libssl3 (>= 3.0.0~~alpha1), libstdc++6 (>= 12), libtinyxml2-9 (>= 8.0.0), libyaml-cpp0.7 (>= 0.7.0)
+Priority: optional
+Section: science
+Filename: pool/main/s/simportal/simportal_0.1.4+jammy_amd64.deb
+Size: 9317414
+SHA256: 13a25f7c2c4957a1cf773136fa6baf43bfccd89f680fa3288ddf77891137e407
+SHA1: bf8c787a968c1ad5565cd1ed5d54dc81d189b163
+MD5sum: 82bfa093a9e294248624c99651c0db27
+Description: MuJoCo robotics simulator with a ROS 2 compatible DDS interface
+ simportal runs MuJoCo scenarios and exposes them over Fast DDS using the ROS 2 wire format, with an optional Unreal Engine renderer and a header-only client SDK. Requires a license: run 'simportal-license activate <key>'.
+Homepage: https://lynxtechs.com
+Maintainer: Lynx Technologies <license@lynxtechs.com>
+Recommends: python3-yaml
+Version: 0.1.4+jammy
+Installed-Size: 57328
+

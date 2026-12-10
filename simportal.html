@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>simportal apt packages</title>
+<style>body{font-family:system-ui,sans-serif;max-width:820px;margin:2.5rem auto;padding:0 1.2rem;line-height:1.55}
+pre{background:#1115;padding:1rem;border-radius:8px;overflow-x:auto}</style></head>
+<body>
+<h1>simportal</h1>
+<p>Ubuntu 22.04 (jammy) and 24.04 (noble), amd64 and arm64. Nothing from ROS is required.
+If this machine already uses apt.lynxtechs.com for lxmaster, run only the last line.</p>
+<pre><code>curl -fsSL https://apt.lynxtechs.com/lxmaster.gpg | sudo tee /usr/share/keyrings/lxmaster.gpg >/dev/null
+echo "deb [signed-by=/usr/share/keyrings/lxmaster.gpg] https://apt.lynxtechs.com $(. /etc/os-release; echo $VERSION_CODENAME) main" | sudo tee /etc/apt/sources.list.d/lxmaster.list
+sudo apt update && sudo apt install simportal</code></pre>
+<p>Then activate: <code>simportal-license activate &lt;license-key&gt;</code></p>
+</body></html>

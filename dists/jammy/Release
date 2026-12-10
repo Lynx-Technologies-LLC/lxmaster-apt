@@ -1,28 +1,28 @@
 Origin: LXMASTER
 Label: LXMASTER
 Codename: jammy
-Date: Fri, 02 Oct 2026 19:17:55 UTC
+Date: Thu, 10 Dec 2026 16:15:52 UTC
 Architectures: amd64 arm64
 Components: main
 Description: LXMASTER apt repository (Ubuntu 22.04 LTS / jammy)
 MD5Sum:
- 03f037bddb713454ad82a618881335f1 638 main/binary-amd64/Packages
- 869f30d6d760ad64b40841ea64de7175 447 main/binary-amd64/Packages.gz
+ b36dafb2f969cc1442b982ac70c005e1 1626 main/binary-amd64/Packages
+ f2708924e4642661838527668342692e 875 main/binary-amd64/Packages.gz
  fba391067d8ed68bbc937696e92fafb2 133 main/binary-amd64/Release
- 0bea86b3e81a0771a1c436ae3e5e31d1 638 main/binary-arm64/Packages
- bc6353d87d5542910f5a130bfc8d3451 445 main/binary-arm64/Packages.gz
+ 287e418ecb87c6991af4978b76049a48 1626 main/binary-arm64/Packages
+ 4f1b17405b72e67609f1ec4564b32056 871 main/binary-arm64/Packages.gz
  aad078f86642d3c4ca3395e135c02584 133 main/binary-arm64/Release
 SHA1:
- 6c40065eeae1ed34be206ed6229853435f084295 638 main/binary-amd64/Packages
- 1522b33d1561bf27461355ef185b1d0bb43a7a4c 447 main/binary-amd64/Packages.gz
+ 642750e288c95ca13da9d100d1823d4b6056a664 1626 main/binary-amd64/Packages
+ a882db3b42c8f04f5fd0e4d5faaee195eb2ab851 875 main/binary-amd64/Packages.gz
  9f097e4b1891b2c168a1c2a7acc9cfa1f893ce4e 133 main/binary-amd64/Release
- 2036290e9336db55854efd1ce06c8b1039149eea 638 main/binary-arm64/Packages
- 5bdf603a094b26ab2fefaa6df5f374ce54d829c5 445 main/binary-arm64/Packages.gz
+ 25244a71b8ba286438bcd3e8322e3dd8a1626bde 1626 main/binary-arm64/Packages
+ 19188e231e1328a48e2077731b86aeaa90ee495b 871 main/binary-arm64/Packages.gz
  1eaf77ab3e6cd84d9a2f880f64e8e4e27de026c5 133 main/binary-arm64/Release
 SHA256:
- 77dd40b7ffe6d5d8633bb0b08b2d79b41089af35f8010148972a772c6f6d321c 638 main/binary-amd64/Packages
- 441bd81bcfce51db0f7a37dc1141c69e05ce6e205e94b899c897103646aacc18 447 main/binary-amd64/Packages.gz
+ 85ee35a537d7ae5deeb44f4c353eb94b7e7ffa3707255536321280c6f00e616d 1626 main/binary-amd64/Packages
+ 0a5b0bb21bac83830edb31d3a9ad440383ee5ae8d5aac6251a705ff39e3d8c69 875 main/binary-amd64/Packages.gz
  1d40cb95b800bf84ade4a2c5bbe5976eb451bc051a2d549473c00033580efb8d 133 main/binary-amd64/Release
- 38108583b2abbc93faf340a5f5bf2e9b32728113154deb91b167e686b3364f7b 638 main/binary-arm64/Packages
- fc586cb9692f49c789a40228ecbe25364889e13661d9bef1c579d77ac8531841 445 main/binary-arm64/Packages.gz
+ 1694fd870a00fc3195552a62ff7306de6945957ab7b7eb7860163fa3d02da0ac 1626 main/binary-arm64/Packages
+ 6a0e61ea622677cb86b7609f85076dfaff12e7b432ff1e3f53969ebf549f0c7b 871 main/binary-arm64/Packages.gz
  1206843b63300ebf84faab27802d30e181a9d978fb422960615978f255e9435f 133 main/binary-arm64/Release
