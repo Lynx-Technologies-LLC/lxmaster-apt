@@ -4,35 +4,35 @@ Hash: SHA512
 Origin: LXMASTER
 Label: LXMASTER
 Codename: jammy
-Date: Thu, 10 Dec 2026 16:15:52 UTC
+Date: Fri, 11 Dec 2026 18:08:56 UTC
 Architectures: amd64 arm64
 Components: main
 Description: LXMASTER apt repository (Ubuntu 22.04 LTS / jammy)
 MD5Sum:
- b36dafb2f969cc1442b982ac70c005e1 1626 main/binary-amd64/Packages
- f2708924e4642661838527668342692e 875 main/binary-amd64/Packages.gz
+ e7e2584ca5720613421c85b1dbdecf51 1626 main/binary-amd64/Packages
+ dcec80d5a59ba16cbdacbcab108f9faa 874 main/binary-amd64/Packages.gz
  fba391067d8ed68bbc937696e92fafb2 133 main/binary-amd64/Release
- 287e418ecb87c6991af4978b76049a48 1626 main/binary-arm64/Packages
- 4f1b17405b72e67609f1ec4564b32056 871 main/binary-arm64/Packages.gz
+ f5ed2189823546eaaa6928cea1ceeedd 1626 main/binary-arm64/Packages
+ 560c21be4a19891586b9267bdf1dfdc0 872 main/binary-arm64/Packages.gz
  aad078f86642d3c4ca3395e135c02584 133 main/binary-arm64/Release
 SHA1:
- 642750e288c95ca13da9d100d1823d4b6056a664 1626 main/binary-amd64/Packages
- a882db3b42c8f04f5fd0e4d5faaee195eb2ab851 875 main/binary-amd64/Packages.gz
+ 321fcef64072937eea1bbb1229aa379fea573773 1626 main/binary-amd64/Packages
+ 8f0e6ff60200db39ad0ba5d705b28b145dda0872 874 main/binary-amd64/Packages.gz
  9f097e4b1891b2c168a1c2a7acc9cfa1f893ce4e 133 main/binary-amd64/Release
- 25244a71b8ba286438bcd3e8322e3dd8a1626bde 1626 main/binary-arm64/Packages
- 19188e231e1328a48e2077731b86aeaa90ee495b 871 main/binary-arm64/Packages.gz
+ 639c5359dc29d268a45b8a9b82dc640f683ac5b7 1626 main/binary-arm64/Packages
+ b6eaf2272d16493d85235a19ab1ae2246842bc9e 872 main/binary-arm64/Packages.gz
  1eaf77ab3e6cd84d9a2f880f64e8e4e27de026c5 133 main/binary-arm64/Release
 SHA256:
- 85ee35a537d7ae5deeb44f4c353eb94b7e7ffa3707255536321280c6f00e616d 1626 main/binary-amd64/Packages
- 0a5b0bb21bac83830edb31d3a9ad440383ee5ae8d5aac6251a705ff39e3d8c69 875 main/binary-amd64/Packages.gz
+ 754ba74ee5bc340be45f7047c9781d4f410489ca84c1a77af1301e488297efc7 1626 main/binary-amd64/Packages
+ 886dc8c0a33a91554c3f2b0364cb09a81720cdba8a425bcd959ec64c94a0a343 874 main/binary-amd64/Packages.gz
  1d40cb95b800bf84ade4a2c5bbe5976eb451bc051a2d549473c00033580efb8d 133 main/binary-amd64/Release
- 1694fd870a00fc3195552a62ff7306de6945957ab7b7eb7860163fa3d02da0ac 1626 main/binary-arm64/Packages
- 6a0e61ea622677cb86b7609f85076dfaff12e7b432ff1e3f53969ebf549f0c7b 871 main/binary-arm64/Packages.gz
+ bad6681c2d8643f99154fbed49fa3dbbe90b812c28594c87285ec95a99b3b5a4 1626 main/binary-arm64/Packages
+ 0a59e0a2dd4a30fdc32806db91bd8e61ac470905284ff4d43cb8e01d7b499ffb 872 main/binary-arm64/Packages.gz
  1206843b63300ebf84faab27802d30e181a9d978fb422960615978f255e9435f 133 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQho7Bhvz6C/Fi3o6h1rynT2f9NDwUCaxrQOAAKCRB1rynT2f9N
-D7bSAQDqnEPiCiotvcrVKGT4DpBYK2umCwsN+EyN3xVag3FoXAD7BJED+f7/i+kI
-4wOpKOnDxPWrTnKPVt3lVxkDwD7gkQo=
-=lBLw
+iHUEARYKAB0WIQQho7Bhvz6C/Fi3o6h1rynT2f9NDwUCaxw8OAAKCRB1rynT2f9N
+D4mDAQC+SDIl7le0NfZmAMhRT2l0q7dOQLiniJMFdkxzso6fZwD9EVa+5YSDMS1B
+TtaeHxhhkSCnnJletP+6U+QlVUFVdAA=
+=FIJ1
 -----END PGP SIGNATURE-----

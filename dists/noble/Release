@@ -1,28 +1,28 @@
 Origin: LXMASTER
 Label: LXMASTER
 Codename: noble
-Date: Thu, 10 Dec 2026 16:15:52 UTC
+Date: Fri, 11 Dec 2026 18:08:56 UTC
 Architectures: amd64 arm64
 Components: main
 Description: LXMASTER apt repository (Ubuntu 24.04 LTS / noble)
 MD5Sum:
- 6ee9680e7c266bf6edc3e506971ea810 1648 main/binary-amd64/Packages
- fa5850f82a400bd3e1d2a6a0f1a1ff46 875 main/binary-amd64/Packages.gz
+ 17b9b95a9b41f1486139eac80e2750c1 1648 main/binary-amd64/Packages
+ 2a7a2dbe2b9bc14c7a2db22a74c2639e 874 main/binary-amd64/Packages.gz
  cdfcb4f95152718590a455aa4fc38363 133 main/binary-amd64/Release
- c46440c99819e82dbb905894944a7974 1648 main/binary-arm64/Packages
- 8c29b535725bb5757b8f825ebfa7ce22 872 main/binary-arm64/Packages.gz
+ c60f8f78b15d695aa90c6c841ca4c94e 1648 main/binary-arm64/Packages
+ f30afc46e212f245154469b23a8b0d40 871 main/binary-arm64/Packages.gz
  38e5b9300610c3c41d7dc46953807d00 133 main/binary-arm64/Release
 SHA1:
- 1ba4ff7bfcbc005271d79da0314056314c388d19 1648 main/binary-amd64/Packages
- e9e8f8e440cc1303940aef45e5931a6d951cc101 875 main/binary-amd64/Packages.gz
+ b947ea64e71406b8738a87095bf05d75025277a3 1648 main/binary-amd64/Packages
+ 2c807f9d8c0578f1fd7c0c9ff291164f8a055829 874 main/binary-amd64/Packages.gz
  193830b4c35ba5e79b42459ccae25c39632cedda 133 main/binary-amd64/Release
- 06ff037d6e9236cd175259544e22224f1f11ce38 1648 main/binary-arm64/Packages
- f2fb3a4f025379d216b877138f135da4fdbca3f8 872 main/binary-arm64/Packages.gz
+ 93acd8c09c1d4a85581c1e323b94e5489bc493b2 1648 main/binary-arm64/Packages
+ 94a6cf08c1c635980d2169739ab2f44c41f31f45 871 main/binary-arm64/Packages.gz
  b48da0dffa5d4ad070e88dcb890767978332497f 133 main/binary-arm64/Release
 SHA256:
- 34f5860c16928af7bfe205c99c5c4daff755525c8a4fc92270f45dc264084bc2 1648 main/binary-amd64/Packages
- 49c932f6f53b1a1ce1d37a8472da97ff6c4ddc74f94301f4724eefee18fa07e7 875 main/binary-amd64/Packages.gz
+ 164340214f489540a7a6aeec8be658f7ffc4307fe36f4334ef24bae6c1956b21 1648 main/binary-amd64/Packages
+ edf6fdc8c291e7387ed855c59b35551807a8def62f95e1031204373013760bb6 874 main/binary-amd64/Packages.gz
  2c422a9246ac4403fdf107466efc98a2261faf01c6582c5f0a39253164b90edd 133 main/binary-amd64/Release
- 5403bfd9e7bd7ab597ff08267a1e7993803c69699fa1a12921c88e1f33c2a640 1648 main/binary-arm64/Packages
- 201f626b719abfef675b9b7d10657a38884c1c6218c952ed1cd56a80565e86b0 872 main/binary-arm64/Packages.gz
+ 7258940ef075fe2eb2a8b18e47e96669adfdf090d6ecb0435cb7b1f58d55c1c6 1648 main/binary-arm64/Packages
+ ad9e96d24fdc951c304cf642c466936bd3d0c350d1ccabe8d6f5d6d2ba0ca243 871 main/binary-arm64/Packages.gz
  461a51985653133ae925c1d91420d7933d5133204d644a8fd120b6de8a2efe89 133 main/binary-arm64/Release
